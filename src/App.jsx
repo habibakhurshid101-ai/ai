@@ -10,7 +10,7 @@ import Blog from './pages/blog/index';
 import Pricing from './pages/pricing/index';
 import AboutUs from './pages/about-us/index';
 import ContactUs from './pages/contact-us/index'; 
-import Home from './pages/Home';
+import Home from './pages/Home/index';
 const App = () => {
   return (
     <div>
