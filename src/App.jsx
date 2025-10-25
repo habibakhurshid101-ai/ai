@@ -2,7 +2,6 @@ import React from 'react'
 import Footer from './components/Footer';
 import Header from './components/Header';
 import { Route, Routes } from 'react-router-dom';
-import Home from './pages/Home';
 import Feature from './pages/features/index';
 import Solutions from './pages/solutions/index';
 import SolutionDetail from './components/solution-detail/SolutionDetails';
@@ -11,6 +10,7 @@ import Blog from './pages/blog/index';
 import Pricing from './pages/pricing/index';
 import AboutUs from './pages/about-us/index';
 import ContactUs from './pages/contact-us/index'; 
+import Home from './pages/Home';
 const App = () => {
   return (
     <div>
